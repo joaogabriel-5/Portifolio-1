@@ -75,7 +75,7 @@ const DADOS = {
       descricao: "site de conversão de moedas",
       tags: ["HTML", "CSS"],
       imagem: "geo-coins (1).png",
-      linkDemo: "https://vercel.com/joel-juniors-projects-a50bf7a4/geocoins1",
+      linkDemo: "https://geocoins1-xi.vercel.app/",
       linkRepo: "https://github.com/juniorjoelalves/Geocoins"
     }
   ],
